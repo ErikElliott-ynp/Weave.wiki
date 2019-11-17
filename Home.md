@@ -2,8 +2,8 @@ Welcome to the Weave wiki! Weave is user-friendly, interactive, and customizable
 
 [Weave Live](#) 
 
-[MVP List](#) 
-[Schema](#) 
-[Sample State](#) 
-[Frontend Routes and Components](#) 
-[Backend Routes](#) 
+* [MVP List](#) 
+* [Schema](#) 
+* [Sample State](#) 
+* [Frontend Routes and Components](#) 
+* [Backend Routes](#) 
