@@ -23,15 +23,25 @@
 * API 
   * API Util 
   * Twitter Feed
-* Style
 
 ### Instagram
 * API 
   * API Util
   * Instagram Feed 
-* Style 
+* Style
 
 ### Additional Layout 
 * Boxes (Resizing/Drag and Drop)
 
 ### Reddit/Spotify (BONUS)
+* Reddit
+  * API 
+    * API Util 
+    * Feed
+    * Style
+* Spotify 
+  * API 
+    * API Util
+    * Player
+  * Search
+    * Style
