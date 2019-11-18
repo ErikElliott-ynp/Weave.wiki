@@ -5,4 +5,5 @@ Welcome to the Weave wiki! Weave is user-friendly, interactive, and customizable
 * [Background and Overview](#) 
 * [Functionality and MVPs](#) 
 * [Technologies and Challenges](#) 
-* [Group Members and Work Breakdown](#) 
+* [Group Members and Work Breakdown](https://github.com/ErikElliott-ynp/Weave/wiki/Group-Members-and-Work-Breakdown) 
+
