@@ -1,45 +1,50 @@
 **Alex Nguyen, Jeremy Rosenburg, Erik Elliot, Zak Johnson**
 
-### Read Me
+### Read Me (0.5 Days)
 * Collaborative 
 
-### Heroku
+### Heroku (0.25 Days)
 * Collaborative
   * We will need to coordinate and merge before pushing together
 
-### User Auth
+### User Auth (0.5 Days)
 * Back End
 * Front End
   * Errors to persist
   * Style pages
 
-### Dashboard
+### Splash Page (0.25 Days)
+* Conditionally rendering buttons
+* Style
+* (BONUS) Demo of Dashboard (0.5 Days)
+
+### Dashboard (1 Day)
 * Build 
   * Style
   * Layouts
     * Widget Style Tabs 
 
-### Twitter
+### Twitter (1.5 Days)
 * API 
   * API Util 
   * Twitter Feed
 
-### Instagram
+### Instagram (1.5 Days)
 * API 
   * API Util
   * Instagram Feed 
 * Style
 
-### Additional Layout 
+### Additional Layout (1 Day)
 * Boxes (Resizing/Drag and Drop)
 
-### Reddit/Spotify (BONUS)
-* Reddit
+### Reddit/Spotify (BONUS) (2 Days)
+* Reddit (1 Day)
   * API 
     * API Util 
     * Feed
     * Style
-* Spotify 
+* Spotify (1 Day)
   * API 
     * API Util
     * Player
