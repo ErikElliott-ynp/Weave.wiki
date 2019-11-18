@@ -3,7 +3,7 @@ Welcome to the Weave wiki! Weave is user-friendly, interactive, and customizable
 [Weave Live](#) 
 
 * [Background and Overview](#) 
-* [Functionality and MVPs](#) 
+* [Functionality and MVPs](https://github.com/ErikElliott-ynp/Weave/wiki/Functionality-and-MVP-List) 
 * [Technologies and Challenges](#) 
 * [Group Members and Work Breakdown](https://github.com/ErikElliott-ynp/Weave/wiki/Group-Members-and-Work-Breakdown) 
 
